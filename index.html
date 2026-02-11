@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>int. Supermarket</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#F5EFE6;
+      --panel:#EFE6DC;
+      --ink:#222;
+      --muted:#5B544D;
+      --line:rgba(34,34,34,.18);
+      --btnbg:transparent;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      letter-spacing:.2px;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+    .nav{
+      position:sticky;top:0;backdrop-filter:saturate(140%) blur(10px);
+      background:color-mix(in srgb, var(--bg) 88%, transparent);
+      border-bottom:1px solid var(--line);
+      z-index:10;
+    }
+    .navin{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{
+      font-family:"Cormorant Garamond", serif;
+      font-size:20px; letter-spacing:1px;
+    }
+    .links{display:flex;gap:16px;font-size:13px;color:var(--muted)}
+    .hero{padding:78px 0 48px}
+    h1{
+      font-family:"Cormorant Garamond", serif;
+      font-weight:600;
+      font-size:48px;
+      letter-spacing:2px;
+      margin:0 0 12px;
+    }
+    .sub{max-width:640px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.7}
+    .cta{
+      display:inline-flex;align-items:center;justify-content:center;
+      margin-top:26px;
+      padding:12px 22px;
+      border:1px solid var(--line);
+      background:var(--btnbg);
+      font-size:12px;
+      letter-spacing:1.2px;
+      text-transform:uppercase;
+    }
+    .section{padding:58px 0;border-top:1px solid var(--line)}
+    .title{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)} h1{font-size:40px}}
+    @media (max-width:620px){.grid{grid-template-columns:1fr} h1{font-size:34px}}
+    .card{
+      background:var(--panel);
+      border:1px solid var(--line);
+      padding:16px;
+      text-align:left;
+    }
+    .ph{
+      aspect-ratio:4/5;
+      background:linear-gradient(135deg, rgba(34,34,34,.06), rgba(34,34,34,.02));
+      border:1px solid rgba(34,34,34,.10);
+      display:flex;align-items:center;justify-content:center;
+      color:rgba(34,34,34,.45);
+      font-size:12px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .meta{margin-top:12px}
+    .drop{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+    .name{margin:6px 0 10px;font-family:"Cormorant Garamond", serif;font-size:22px}
+    .btn{
+      display:inline-block;
+      padding:10px 14px;
+      border:1px solid var(--line);
+      font-size:12px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+      color:var(--ink);
+    }
+    .two{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+    @media (max-width:900px){.two{grid-template-columns:1fr}}
+    p{margin:0;color:var(--muted);line-height:1.8;font-size:14px}
+    .tools{display:grid;gap:10px;color:var(--muted);font-size:14px}
+    form{display:grid;gap:12px}
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.55);
+      font:inherit;
+    }
+    textarea{min-height:140px;resize:vertical}
+    .foot{
+      padding:34px 0;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+      text-align:center;
+    }
+    .social{display:flex;gap:14px;justify-content:center;margin:10px 0 0}
+    .tag{opacity:.75}
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="wrap navin">
+      <div class="brand">int. Supermarket</div>
+      <div class="links">
+        <a href="#drops">Drops</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap hero">
+    <h1>AI INTERNATIONAL SUPERMARKET</h1>
+    <div class="sub">
+      Cinematic Groceries. Daily Artificial Drops.<br>
+      Not sold. Fully visual. Global supermarket fiction.
+    </div>
+    <a class="cta" href="#drops">Enter</a>
+  </div>
+
+  <div class="section" id="drops">
+    <div class="wrap">
+      <div class="title">Latest Drops</div>
+      <div class="grid">
+        <div class="card">
+          <div class="ph">Product Placeholder</div>
+          <div class="meta">
+            <div class="drop">Drop 001</div>
+            <div class="name">Coming Soon</div>
+            <a class="btn" href="#">View Drop</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ph">Product Placeholder</div>
+          <div class="meta">
+            <div class="drop">Drop 002</div>
+            <div class="name">Coming Soon</div>
+            <a class="btn" href="#">View Drop</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ph">Product Placeholder</div>
+          <div class="meta">
+            <div class="drop">Drop 003</div>
+            <div class="name">Coming Soon</div>
+            <a class="btn" href="#">View Drop</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ph">Product Placeholder</div>
+          <div class="meta">
+            <div class="drop">Drop 004</div>
+            <div class="name">Coming Soon</div>
+            <a class="btn" href="#">View Drop</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ph">Product Placeholder</div>
+          <div class="meta">
+            <div class="drop">Drop 005</div>
+            <div class="name">Coming Soon</div>
+            <a class="btn" href="#">View Drop</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ph">Product Placeholder</div>
+          <div class="meta">
+            <div class="drop">Drop 006</div>
+            <div class="name">Coming Soon</div>
+            <a class="btn" href="#">View Drop</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="about">
+    <div class="wrap two">
+      <div>
+        <div class="title">About</div>
+        <p>
+          int. Supermarket is a cinematic AI grocery universe. We create hyper-real artificial products daily —
+          packaging, flavors, and ad-shots designed to feel premium, global, and editorial.
+        </p>
+      </div>
+      <div>
+        <div class="title">Creative Tools</div>
+        <div class="tools">
+          <div>ChatGPT Pro</div>
+          <div>CapCut Pro</div>
+          <div>Kling AI</div>
+          <div>ElevenLabs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="contact">
+    <div class="wrap two">
+      <div>
+        <div class="title">Contact</div>
+        <p>For collaborations, licensing, or brand inquiries — send a message.</p>
+      </div>
+      <div>
+        <div class="title">Email Form</div>
+        <form action="https://formsubmit.co/tony@intsupermarket.com" method="POST">
+          <input type="hidden" name="_subject" value="int. Supermarket — Website Inquiry">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="name" placeholder="Name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <textarea name="message" placeholder="Message" required></textarea>
+          <button class="btn" type="submit">Send</button>
+        </form>
+        <p class="tag" style="margin-top:10px;">Replace DEINE_EMAIL_HIER with your Google Workspace email.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    © int. Supermarket
+    <div class="social">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="TikTok">TikTok</a>
+      <a href="#" aria-label="Pinterest">Pinterest</a>
+      <a href="#" aria-label="YouTube">YouTube</a>
+    </div>
+  </div>
+</body>
+</html>
